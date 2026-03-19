@@ -7,5 +7,5 @@ Whether it's launching an MVP quickly, building a full SaaS platform, or develop
 ---
 
 - 🌐 Portfolio: [abdelrahmanabdelmoaty.com](https://abdelrahmanabdelmoaty.com)
-- 📬 Email: [contact@abdelrahmanabdelmoaty.com](mailto:contact@abdelrahmanabdelmoaty.com)
+- 📬 Email: [hello@abdelrahmanabdelmoaty.com](mailto:hello@abdelrahmanabdelmoaty.com)
 - 🔗 LinkedIn: [linkedin.com/in/abdelrahman-abdelmoaty](https://linkedin.com/in/abdelrahman-abdelmoaty)
